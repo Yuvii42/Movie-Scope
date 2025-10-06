@@ -1,0 +1,9 @@
+body {
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+.card-img-top {
+  height: 300px;
+  object-fit: cover;
+}
